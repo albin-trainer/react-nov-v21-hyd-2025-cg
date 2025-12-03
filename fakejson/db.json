@@ -1,0 +1,52 @@
+{
+  "customers": [
+    {
+      "id": "3",
+      "name": "Ashu",
+      "gender": "female",
+      "age": "22",
+      "email": "ashu@cg.com",
+      "address": {
+        "doorNo": "C101",
+        "placeName": "Hyderabad",
+        "pincode": "500001"
+      }
+    },
+    {
+      "id": "4",
+      "name": "Koushal",
+      "gender": "male",
+      "age": 22,
+      "email": "koushal@cg.com",
+      "address": {
+        "doorNo": "D101",
+        "placeName": "Lucknow",
+        "pincode": 226001
+      }
+    },
+    {
+      "id": "11",
+      "name": "Tushsar",
+      "gender": "male",
+      "age": "20",
+      "email": "Tushsar@cg.com",
+      "address": {
+        "doorNo": "111",
+        "placeName": "hyd",
+        "pincode": "123456"
+      }
+    },
+    {
+      "id": "",
+      "name": "",
+      "gender": "",
+      "age": "",
+      "email": "",
+      "address": {
+        "doorNo": "",
+        "placeName": "",
+        "pincode": ""
+      }
+    }
+  ]
+}

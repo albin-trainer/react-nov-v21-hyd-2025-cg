@@ -1,0 +1,3 @@
+useState(); //to maintain state
+useEffect() //to allows you to perform side effects in your components.
+     side effects are: fetching data, directly updating the DOM, and timers.

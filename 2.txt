@@ -1,0 +1,29 @@
+function Person(){
+    return <div>
+    <h1>Albin</h1>
+    <h2>Bangalore</h2>
+    </div>  
+}
+
+var divElement=document.getElementById("app");
+const root = ReactDOM.createRoot(divElement);
+root.render(<Person/>);
+
+------------------------------------
+function Person(props){
+    return <div>
+    <h1>{props.name}</h1>
+    <h2>{props.addr}</h2>   
+      <Work c={props.company} j={props.job} />
+    </div>  
+}
+function Work(props){
+  return <div> 
+    <h1>Work component</h1>
+    <h2> {props.c} </h2>
+     <h2> {props.j} </h2>
+    </div>
+}
+var divElement=document.getElementById("app");
+const root = ReactDOM.createRoot(divElement);
+root.render(<Person name="Albin" addr="Hyd" company="cg" job="trainer"/>);

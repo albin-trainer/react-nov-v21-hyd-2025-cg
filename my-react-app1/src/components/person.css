@@ -1,0 +1,20 @@
+.person{
+    border-style: solid;
+    border-color: chocolate;
+    text-align: left;
+    font-size: 50%;
+    margin-left: 20%;
+    margin-bottom: 5%;
+    width: 200px;
+    float: left;
+    background-color: lightblue;
+}
+
+.mycard{
+    width: 400px;
+    float: left;
+    margin: 1%;
+}
+.delIcon{
+    float:right
+}

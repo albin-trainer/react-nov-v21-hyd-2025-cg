@@ -1,0 +1,14 @@
+steps to add routing .....
+  1) npm install react-router-dom
+  2) confirm the installation in package.json under dependencies section
+  3) update  main.jsx
+        <BrowserRouter>
+    <App />
+    </BrowserRouter>
+
+4) update menu.js
+      <Menu/>
+    <Routes>
+        <Route path='/customers' element={<Customers/>} />
+        <Route path='/form' element={<CustomerForm/>}/>
+    </Routes>
