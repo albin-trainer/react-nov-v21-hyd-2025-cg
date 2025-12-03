@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <script>
+            var nums=[10,20,30,40,50];
+
+          /*  nums.forEach(print);
+
+            function print(x){
+                console.log(`******${x}******`)
+            }
+            */
+           //convert into arrow function  .....
+           nums.forEach(function (x){
+            console.log(`******${x}******`);
+           });
+
+           nums.forEach( (x)=>console.log(x) );
+           console.log("-----------------");
+
+           var arr2=nums.map(makeDouble); //this will returns a new Array !!!!! 
+
+           arr2.forEach((x)=>console.log(x))
+
+
+           function makeDouble(x){
+               return x*3;
+           }
+
+        </script>
+    </head>
+</html>

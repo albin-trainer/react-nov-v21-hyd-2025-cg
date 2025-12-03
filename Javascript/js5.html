@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <script>
+            var add= function (x,y){
+                return x+y;
+            }
+
+            var diff= function (x,y){
+                return x-y;
+            }
+
+            function calculator(c,a,b){
+                return c(a,b);
+            }
+         var result=calculator(add,10,10);
+         console.log(result)
+
+         var prodResult=calculator(function (x,y){return x*y},9,9 );
+         console.log(prodResult)
+         console.log("-----Arrow function ------")
+         prodResult=calculator( (x,y) => {return x*y},9,10 );
+         console.log(prodResult)
+
+         prodResult=calculator( (x,y) => x*y,9,5 );
+         console.log(prodResult)
+
+        </script>
+    </head>
+</html>

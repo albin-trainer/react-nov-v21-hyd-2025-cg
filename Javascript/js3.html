@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <script>
+            var products=[]; //empty array ....
+            function addNewProduct(){
+                // add new product in the array   (push)    
+                let pname=document.getElementById("pname").value; //gives the text box value
+                products.push(pname);         
+            }
+            function displayAll(){
+                for(let p of products){
+                    console.log(p)
+                }
+            }
+            function removeLastProduct(){
+                //remove last element in the array (pop)
+                products.pop();
+            }
+            function removeFirstProduct(){
+                //remove 1st item in the array (shift)
+                products.shift();
+            }
+            function addAsFirstProduct(){
+                //add in the 1st element (unshift)
+                let pname=document.getElementById("pname").value;
+                products.unshift(pname);
+                }      
+                
+             
+        </script>
+    </head>
+    <body>
+        <h1> My Shopping App</h1>
+        Enter Product name : <input type ="text" id="pname">
+        <button onclick="addNewProduct()">Add@End</button>
+        <button>remove Last</button>
+        <button>Remove 1st element</button>
+        <button>Add@First</button>
+        <button onclick="displayAll()">Display All</button>
+    </body>
+</html>
